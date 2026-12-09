@@ -724,6 +724,7 @@
 89.110.76.229
 89.117.57.95
 89.127.235.120
+89.149.242.167
 89.234.156.205
 9.rarbg.com
 9.rarbg.me
@@ -1008,6 +1009,7 @@ tracker.bt4g.com
 tracker.btorrent.xyz
 tracker.btsync.gq
 tracker.bug38.com
+tracker.bunk.im
 tracker.bz
 tracker.cloudbase.store
 tracker.cloudit.top
@@ -1189,6 +1191,7 @@ tracker810.xyz
 trackergjmjgh6jfqjf5db6wagbgmfh3gp2msej7z4tpdjo5cuya.b32.i2p
 trackers.mlsub.net
 ttk2.nbaonlineservice.com
+tycho.sytes.net
 u.peer-exchange.download
 uabits.today
 uatracker.net
