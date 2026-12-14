@@ -138,6 +138,7 @@
 135.125.198.235
 135.125.202.143
 135.125.236.64
+135.126.26.82
 138.124.183.78
 138.186.10.167
 138.199.241.244
@@ -1198,6 +1199,7 @@ tycho.sytes.net
 u.peer-exchange.download
 uabits.today
 uatracker.net
+udp.tracker.linvk.com
 udp.tracker.projectk.org
 udp1.torrust-tracker-demo.com
 utracker.ghostchu-services.top
